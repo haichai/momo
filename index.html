@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+
+<html lang="vi">
+<head>
+<script>
+  (function() {
+    try {
+      var originalFetch = window.fetch;
+      var currentFetch = originalFetch;
+      Object.defineProperty(window, 'fetch', {
+        get: function() {
+          return currentFetch;
+        },
+        set: function(val) {
+          currentFetch = val;
+        },
+        configurable: true,
+        enumerable: true
+      });
+    } catch (e) {
+      console.warn("Could not redefine window.fetch property:", e);
+    }
+  })();
+</script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Momo Trust</title>
+<link href="style.css" rel="stylesheet"/>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Momo+Trust+Display&family=Momo+Trust+Sans:wght@200..800&display=swap');
+</style>
+<script defer src="script.js"></script></head>
+<body>
+<header>
+<div class="wrap nav" id="navbar-container">
+<div class="logo navbar-brand-logos" id="navbar-logos">
+<img src="https://homepage.momocdn.net/fileuploads/svg/momo-file-240411162904.svg" alt="MoMo Logo" class="momo-logo-img" id="navbar-momo-logo"/>
+<span class="logo-divider" id="navbar-logo-divider">×</span>
+<img src="https://ipos.vn/wp-content/uploads/2025/08/logo.svg" alt="iPOS Logo" class="ipos-logo-img" id="navbar-ipos-logo"/>
+</div>
+<div class="links" id="navbar-links">
+<a href="#tinhnang">Tính năng</a>
+<a href="#loiich">Lợi ích</a>
+<a href="#quytrinh">Quy trình</a>
+<a href="#faq">Hỏi đáp</a>
+</div>
+<a class="cta desktop-cta" id="desktop-cta-btn" href="tel:0349503070">LIÊN HỆ NGAY</a>
+<button class="burger-btn" id="menu-toggle" aria-label="Menu" aria-expanded="false">
+<span></span>
+<span></span>
+<span></span>
+</button>
+</div>
+</header>
+<!-- HERO -->
+<section class="hero">
+<a href="#mo-hinh" style="display: block; width: 100%; cursor: pointer;">
+<picture class="hero-picture">
+<source media="(max-width: 860px)" srcset="https://images.langmodaquangtri.com/momo/HEROBANER-MOBILE.webp" />
+<img src="https://images.langmodaquangtri.com/momo/HEROBANNER-DESK.webp" alt="MoMo x iPOS Hero Banner" class="hero-banner-img" />
+</picture>
+</a>
+</section>
+<!-- KEY MESSAGE HIGHLIGHT -->
+<section class="inline-style-03">
+<div class="wrap">
+<div class="keybar">
+<div class="kb"><img class="ki" src="https://images.langmodaquangtri.com/momo/icon/%5BMOMO%5D_Icon_10.png" alt="Bán được cho mọi khách" /><b>Bán được cho mọi khách</b><small>Nhận thẻ, QR, ví, chạm — đủ cả</small></div>
+<div class="kb"><img class="ki" src="https://images.langmodaquangtri.com/momo/icon/%5BMOMO%5D_Icon_9.png" alt="Tiền về nhanh gọn" /><b>Tiền về nhanh gọn</b><small>Vào đúng tài khoản, rõ ràng</small></div>
+<div class="kb"><img class="ki" src="https://images.langmodaquangtri.com/momo/icon/%5BMOMO%5D_Icon_4.png" alt="Sổ sách nhẹ tênh" /><b>Sổ sách nhẹ tênh</b><small>Hóa đơn &amp; đối soát tự động, khớp VAT</small></div>
+<div class="kb"><img class="ki" src="https://images.langmodaquangtri.com/momo/icon/%5BMOMO%5D_Icon_14.png" alt="Phí thanh toán cạnh tranh" /><b>Phí thanh toán cạnh tranh</b><small>Rõ ràng, hợp lý cho quán nhỏ</small></div>
+</div>
+</div>
+</section>
+<!-- INTRO + PHONE BILL -->
+<section id="tinhnang">
+<div class="wrap intro">
+<div>
+<div class="eyebrow">Máy thanh toán thẻ MoMo × iPOS</div>
+<h2 class="title">Một máy nhỏ gọn — <em>mọi cách thanh toán</em></h2>
+<ul class="check-list">
+<li>Khách quẹt thẻ, chạm điện thoại hay quét QR ngân hàng &amp; ví — <b>cách nào cũng trả được ngay</b>.</li>
+<li>Kết nối phần mềm bán hàng (iPOS): <b>số tiền tự nhảy sang máy</b>, thu ngân bấm là xong.</li>
+<li>Thanh toán khớp đúng hóa đơn có VAT, <b>chính xác từng đồng</b> — chuyên nghiệp với mọi khách.</li>
+<li>Đối soát &amp; báo cáo tự động, <b>phí cạnh tranh, lắp đặt tận nơi</b> — gọn cho chủ quán bận rộn.</li>
+</ul>
+<a class="btn btn-primary" href="tel:0349503070">ĐĂNG KÝ NGAY</a>
+</div>
+<div>
+<img src="https://images.langmodaquangtri.com/momo/banner.webp" alt="Một máy nhỏ gọn — mọi cách thanh toán" class="feature-banner-img" />
+</div>
+</div>
+</section>
+<!-- DEMO CLIP -->
+<section class="inline-style-04" id="democlip">
+<div class="wrap demo-flow-grid">
+<div class="demo-flow-visual">
+<img src="https://images.langmodaquangtri.com/momo/banner%202.webp" alt="MoMo x iPOS Demo Banner" class="demo-banner-img" />
+</div>
+<div class="demo-flow-content">
+<div class="eyebrow">Xem luồng thanh toán</div>
+<h2 class="title">Từ lên đơn đến <em>đối soát</em> — tự động</h2>
+<p class="lead">Số tiền tự đổ từ máy bán hàng, thanh toán khớp hóa đơn có VAT, đối soát &amp; báo cáo chính xác.</p>
+</div>
+</div>
+</section>
+<!-- BEFORE / AFTER (partner benefits) -->
+<section class="inline-style-06" id="loiich">
+<div class="parallax-circle bubble-3" id="loiich-bubble"></div>
+<div class="wrap">
+<div class="center">
+<div class="eyebrow">Đối tác nhận được gì</div>
+<h2 class="title">Trước và sau khi có <em>máy thanh toán thẻ</em></h2>
+<p class="lead">Cùng một cửa hàng — nhưng cách vận hành và doanh thu thay đổi rõ rệt.</p>
+</div>
+<div class="ba">
+<div class="col before">
+<h3>😟 Trước đây</h3>
+<ul>
+<li>Chỉ nhận tiền mặt / vài loại thẻ → dễ mất khách</li>
+<li>Nhân viên gõ số tiền tay, dễ nhầm, thất thoát</li>
+<li>Cuối ngày cộng sổ, đối soát thủ công mệt mỏi</li>
+<li>Số liệu POS lệch hóa đơn, khó kê khai VAT</li>
+<li>Khó chăm sóc &amp; giữ chân khách quen</li>
+</ul>
+</div>
+<div class="col after">
+<h3>😄 Sau khi có máy</h3>
+<ul>
+<li>Nhận đủ thẻ, QR, ví, chạm — <b>chốt được mọi đơn</b></li>
+<li>Số tiền tự đổ từ iPOS, khớp hóa đơn có VAT</li>
+<li>Đối soát &amp; báo cáo tự động — tiết kiệm thời gian</li>
+<li>Số liệu chính xác từng đồng, dễ kê khai thuế</li>
+<li>Tự động tích điểm, voucher — giữ chân khách</li>
+</ul>
+</div>
+</div>
+<div class="center inline-style-07">
+<a class="btn btn-primary" href="#dangky" id="consultation-btn">Nhận tư vấn cho cửa hàng</a>
+</div>
+</div>
+</section>
+<!-- SHOP TYPES -->
+<section id="mo-hinh">
+<div class="wrap">
+<div class="center">
+<div class="eyebrow">Phù hợp mọi mô hình</div>
+<h2 class="title">Hợp với mọi mô hình <em>kinh doanh</em></h2>
+<p class="lead">Dù bạn kinh doanh quán lớn hay tiệm nhỏ, luôn có giải pháp phù hợp.</p>
+</div>
+<div class="grid g3 swipe-mobile">
+<div class="card"><div class="ic"><img src="https://images.langmodaquangtri.com/momo/icon2/cf.png" alt="Tiệm cà phê / trà sữa" class="model-icon-img" /></div><h3>Tiệm cà phê / trà sữa</h3><p>Thu ngân tại quầy nhanh gọn, khách quẹt thẻ hoặc quét QR trong vài giây.</p></div>
+<div class="card"><div class="ic"><img src="https://images.langmodaquangtri.com/momo/icon2/shopping.png" alt="Bán lẻ / tạp hóa" class="model-icon-img" /></div><h3>Bán lẻ / tạp hóa</h3><p>Nhận đủ hình thức thanh toán, giảm rủi ro tiền mặt, tiền về đều đặn.</p></div>
+<div class="card"><div class="ic"><img src="https://images.langmodaquangtri.com/momo/icon2/burger.png" alt="Nhà hàng / quán ăn" class="model-icon-img" /></div><h3>Nhà hàng / quán ăn</h3><p>Thanh toán tại bàn, in hóa đơn có VAT ngay, đối soát cuối ngày tự động.</p></div>
+<div class="card"><div class="ic"><img src="https://images.langmodaquangtri.com/momo/icon2/pill.png" alt="Nhà thuốc" class="model-icon-img" /></div><h3>Nhà thuốc</h3><p>Xuất hóa đơn chính xác, minh bạch, kết nối phần mềm quản lý dược.</p></div>
+<div class="card"><div class="ic"><img src="https://images.langmodaquangtri.com/momo/icon2/phone.png" alt="Điện tử / gia dụng" class="model-icon-img" /></div><h3>Điện tử / gia dụng</h3><p>Hỗ trợ trả góp 0% qua thẻ tín dụng, tăng cơ hội chốt đơn giá trị cao.</p></div>
+<div class="card"><div class="ic"><img src="https://images.langmodaquangtri.com/momo/icon2/house.png" alt="Khách sạn / dịch vụ" class="model-icon-img" /></div><h3>Khách sạn / dịch vụ</h3><p>Chấp nhận thẻ quốc tế, thanh toán không tiếp xúc, trải nghiệm chuyên nghiệp.</p></div>
+</div>
+<div class="swipe-dots" id="biz-model-dots">
+  <span class="dot active" data-index="0"></span>
+  <span class="dot" data-index="1"></span>
+  <span class="dot" data-index="2"></span>
+  <span class="dot" data-index="3"></span>
+  <span class="dot" data-index="4"></span>
+  <span class="dot" data-index="5"></span>
+</div>
+</div>
+</section>
+<!-- PAYMENT METHODS -->
+<section class="inline-style-06">
+<div class="wrap">
+<div class="center">
+<div class="eyebrow">Nhận đủ mọi cách thanh toán</div>
+<h2 class="title">Chấp nhận mọi phương thức <em>khách muốn trả</em></h2>
+</div>
+<div class="pm">
+<div class="m"><div class="i"><img src="https://images.langmodaquangtri.com/momo/icon%203/%5BMOMO%5D_3D_Card.webp" alt="Thẻ" /></div><div><b>Thẻ</b><span>Visa, Mastercard, JCB, Amex, napas</span></div></div>
+<div class="m"><div class="i"><img src="https://images.langmodaquangtri.com/momo/icon%203/qr.webp" alt="QR Code" /></div><div><b>QR Code</b><span>VietQR, QR ngân hàng &amp; ví</span></div></div>
+<div class="m"><div class="i"><img src="https://images.langmodaquangtri.com/momo/icon%203/%5BMOMO%5D_3D_PhoneCard.webp" alt="NFC / Contactless" /></div><div><b>NFC / Contactless</b><span>Apple Pay, Samsung Pay, Google Pay</span></div></div>
+<div class="m"><div class="i"><img src="https://images.langmodaquangtri.com/momo/icon%203/%5BMOMO%5D_3D_Wallet.webp" alt="Ví MoMo" /></div><div><b>Ví MoMo</b><span>Thanh toán &amp; ưu đãi ngay</span></div></div>
+<div class="m"><div class="i"><img src="https://images.langmodaquangtri.com/momo/icon%203/%5BMOMO%5D_3D_BankAccount.webp" alt="Trả góp 0%" /></div><div><b>Trả góp 0%</b><span>Qua thẻ tín dụng cho đơn giá trị cao</span></div></div>
+<div class="m"><div class="i"><img src="https://images.langmodaquangtri.com/momo/icon%203/%5BMOMO%5D_3D_Sale.webp" alt="E-voucher" /></div><div><b>E-voucher</b><span>Mã quà tặng &amp; giảm giá</span></div></div>
+</div>
+</div>
+</section>
+<!-- SOCIAL PROOF (thay [.] bằng tên quán / trích dẫn / logo thật trước khi đăng) -->
+<section class="inline-style-06">
+<div class="wrap">
+<div class="center">
+<div class="eyebrow">Chủ quán nói gì</div>
+<h2 class="title">Được nhiều cửa hàng <em>tin dùng mỗi ngày</em></h2>
+<p class="lead"><b class="inline-style-08">★★★★★</b>  [4.8/5] · từ [hàng nghìn] cửa hàng đang thanh toán qua MoMo × iPOS</p>
+</div>
+<div class="feedback-marquee-container">
+  <div class="feedback-marquee-track">
+    <!-- Group 1 -->
+    <div class="feedback-card">
+      <div class="fb-header">
+        <div class="fb-avatar" style="background: #E83E8C;">T</div>
+        <div class="fb-meta">
+          <div class="fb-name">Chị Thảo</div>
+          <div class="fb-role">Chủ quán cà phê, TP.HCM</div>
+        </div>
+        <div class="fb-stars">★★★★★</div>
+      </div>
+      <p class="fb-content">"Khách quẹt thẻ, quét QR đều nhanh gọn. Cuối ngày số liệu khớp sổ luôn, mình không phải ngồi cộng tay nữa."</p>
+    </div>
+    <div class="feedback-card">
+      <div class="fb-header">
+        <div class="fb-avatar" style="background: #FD7E14;">H</div>
+        <div class="fb-meta">
+          <div class="fb-name">Anh Hưng</div>
+          <div class="fb-role">Chủ nhà hàng, Hà Nội</div>
+        </div>
+        <div class="fb-stars">★★★★★</div>
+      </div>
+      <p class="fb-content">"Tiền về thẳng tài khoản, mỗi giao dịch có chứng từ rõ ràng nên mình yên tâm hơn hẳn, không lo thất thoát."</p>
+    </div>
+    <div class="feedback-card">
+      <div class="fb-header">
+        <div class="fb-avatar" style="background: #007BFF;">T</div>
+        <div class="fb-meta">
+          <div class="fb-name">Anh Tuấn</div>
+          <div class="fb-role">Chủ chuỗi trà sữa, Đà Nẵng</div>
+        </div>
+        <div class="fb-stars">★★★★★</div>
+      </div>
+      <p class="fb-content">"Đi vắng vẫn xem được doanh thu trên điện thoại. Quản lý mấy chi nhánh trà sữa nhẹ nhàng hơn nhiều."</p>
+    </div>
+    <div class="feedback-card">
+      <div class="fb-header">
+        <div class="fb-avatar" style="background: #28A745;">M</div>
+        <div class="fb-meta">
+          <div class="fb-name">Chị Mai</div>
+          <div class="fb-role">Chủ tiệm bánh, Hải Phòng</div>
+        </div>
+        <div class="fb-stars">★★★★★</div>
+      </div>
+      <p class="fb-content">"Mỗi lần thanh toán đều có thông báo âm thanh báo tiền về, nhân viên rảnh tay phục vụ khách, không lo nhầm số tiền."</p>
+    </div>
+    <div class="feedback-card">
+      <div class="fb-header">
+        <div class="fb-avatar" style="background: #6F42C1;">L</div>
+        <div class="fb-meta">
+          <div class="fb-name">Anh Lâm</div>
+          <div class="fb-role">Chủ quán Bar &amp; Bistro, Quận 1</div>
+        </div>
+        <div class="fb-stars">★★★★★</div>
+      </div>
+      <p class="fb-content">"Tích hợp trực tiếp với máy bán hàng iPOS nên in hóa đơn tiện cực kỳ. Khách nước ngoài chạm thẻ Apple Pay phát ăn ngay."</p>
+    </div>
+    <div class="feedback-card">
+      <div class="fb-header">
+        <div class="fb-avatar" style="background: #E83E8C;">H</div>
+        <div class="fb-meta">
+          <div class="fb-name">Chị Hương</div>
+          <div class="fb-role">Chủ shop thời trang, Cần Thơ</div>
+        </div>
+        <div class="fb-stars">★★★★★</div>
+      </div>
+      <p class="fb-content">"Phí thanh toán rất cạnh tranh, đối soát tự động hàng ngày rõ ràng. Từ ngày có máy, quán mình tăng hẳn doanh thu vì khách thích quẹt thẻ."</p>
+    </div>
+    <div class="feedback-card">
+      <div class="fb-header">
+        <div class="fb-avatar" style="background: #17A2B8;">Đ</div>
+        <div class="fb-meta">
+          <div class="fb-name">Anh Đức</div>
+          <div class="fb-role">Chủ chuỗi quán ăn, Bình Dương</div>
+        </div>
+        <div class="fb-stars">★★★★★</div>
+      </div>
+      <p class="fb-content">"Dịch vụ lắp đặt và hỗ trợ của MoMo x iPOS nhanh không tưởng. Vừa đăng ký hôm trước, vài hôm sau đã có máy chạy ngon lành."</p>
+    </div>
+
+    <!-- Group 2 (Identical duplicate for seamless looping) -->
+    <div class="feedback-card">
+      <div class="fb-header">
+        <div class="fb-avatar" style="background: #E83E8C;">T</div>
+        <div class="fb-meta">
+          <div class="fb-name">Chị Thảo</div>
+          <div class="fb-role">Chủ quán cà phê, TP.HCM</div>
+        </div>
+        <div class="fb-stars">★★★★★</div>
+      </div>
+      <p class="fb-content">"Khách quẹt thẻ, quét QR đều nhanh gọn. Cuối ngày số liệu khớp sổ luôn, mình không phải ngồi cộng tay nữa."</p>
+    </div>
+    <div class="feedback-card">
+      <div class="fb-header">
+        <div class="fb-avatar" style="background: #FD7E14;">H</div>
+        <div class="fb-meta">
+          <div class="fb-name">Anh Hưng</div>
+          <div class="fb-role">Chủ nhà hàng, Hà Nội</div>
+        </div>
+        <div class="fb-stars">★★★★★</div>
+      </div>
+      <p class="fb-content">"Tiền về thẳng tài khoản, mỗi giao dịch có chứng từ rõ ràng nên mình yên tâm hơn hẳn, không lo thất thoát."</p>
+    </div>
+    <div class="feedback-card">
+      <div class="fb-header">
+        <div class="fb-avatar" style="background: #007BFF;">T</div>
+        <div class="fb-meta">
+          <div class="fb-name">Anh Tuấn</div>
+          <div class="fb-role">Chủ chuỗi trà sữa, Đà Nẵng</div>
+        </div>
+        <div class="fb-stars">★★★★★</div>
+      </div>
+      <p class="fb-content">"Đi vắng vẫn xem được doanh thu trên điện thoại. Quản lý mấy chi nhánh trà sữa nhẹ nhàng hơn nhiều."</p>
+    </div>
+    <div class="feedback-card">
+      <div class="fb-header">
+        <div class="fb-avatar" style="background: #28A745;">M</div>
+        <div class="fb-meta">
+          <div class="fb-name">Chị Mai</div>
+          <div class="fb-role">Chủ tiệm bánh, Hải Phòng</div>
+        </div>
+        <div class="fb-stars">★★★★★</div>
+      </div>
+      <p class="fb-content">"Mỗi lần thanh toán đều có thông báo âm thanh báo tiền về, nhân viên rảnh tay phục vụ khách, không lo nhầm số tiền."</p>
+    </div>
+    <div class="feedback-card">
+      <div class="fb-header">
+        <div class="fb-avatar" style="background: #6F42C1;">L</div>
+        <div class="fb-meta">
+          <div class="fb-name">Anh Lâm</div>
+          <div class="fb-role">Chủ quán Bar &amp; Bistro, Quận 1</div>
+        </div>
+        <div class="fb-stars">★★★★★</div>
+      </div>
+      <p class="fb-content">"Tích hợp trực tiếp với máy bán hàng iPOS nên in hóa đơn tiện cực kỳ. Khách nước ngoài chạm thẻ Apple Pay phát ăn ngay."</p>
+    </div>
+    <div class="feedback-card">
+      <div class="fb-header">
+        <div class="fb-avatar" style="background: #E83E8C;">H</div>
+        <div class="fb-meta">
+          <div class="fb-name">Chị Hương</div>
+          <div class="fb-role">Chủ shop thời trang, Cần Thơ</div>
+        </div>
+        <div class="fb-stars">★★★★★</div>
+      </div>
+      <p class="fb-content">"Phí thanh toán rất cạnh tranh, đối soát tự động hàng ngày rõ ràng. Từ ngày có máy, quán mình tăng hẳn doanh thu vì khách thích quẹt thẻ."</p>
+    </div>
+    <div class="feedback-card">
+      <div class="fb-header">
+        <div class="fb-avatar" style="background: #17A2B8;">Đ</div>
+        <div class="fb-meta">
+          <div class="fb-name">Anh Đức</div>
+          <div class="fb-role">Chủ chuỗi quán ăn, Bình Dương</div>
+        </div>
+        <div class="fb-stars">★★★★★</div>
+      </div>
+      <p class="fb-content">"Dịch vụ lắp đặt và hỗ trợ của MoMo x iPOS nhanh không tưởng. Vừa đăng ký hôm trước, vài hôm sau đã có máy chạy ngon lành."</p>
+    </div>
+  </div>
+</div>
+<div class="center inline-style-13">
+<div class="eyebrow inline-style-14">Đối tác tiêu biểu</div>
+<div class="logos logos-mobile-swipe">
+<div class="lg"><img src="https://images.langmodaquangtri.com/momo/logo%20%C4%91%E1%BB%91i%20t%C3%A1c/66ce9241a6ac47b8f6aef5fc_EH%20Logo%20-%20Dark%20v2.webp" alt="EH Logo" class="partner-logo-img" /></div>
+<div class="lg"><img src="https://images.langmodaquangtri.com/momo/logo%20%C4%91%E1%BB%91i%20t%C3%A1c/Highlands_Coffee_5G.svg.webp" alt="Highlands Coffee" class="partner-logo-img" /></div>
+<div class="lg"><img src="https://images.langmodaquangtri.com/momo/logo%20%C4%91%E1%BB%91i%20t%C3%A1c/Logo_Phu%CC%81c_Long.svg.webp" alt="Phúc Long" class="partner-logo-img" /></div>
+<div class="lg"><img src="https://images.langmodaquangtri.com/momo/logo%20%C4%91%E1%BB%91i%20t%C3%A1c/The_Coffee_House_logo.svg.webp" alt="The Coffee House" class="partner-logo-img" /></div>
+<div class="lg"><img src="https://images.langmodaquangtri.com/momo/logo%20%C4%91%E1%BB%91i%20t%C3%A1c/adidas-logo-png_seeklogo-168370.png" alt="Adidas" class="partner-logo-img" /></div>
+<div class="lg"><img src="https://images.langmodaquangtri.com/momo/logo%20%C4%91%E1%BB%91i%20t%C3%A1c/logo-katinat.png" alt="Katinat" class="partner-logo-img" /></div>
+<div class="lg"><img src="https://images.langmodaquangtri.com/momo/logo%20%C4%91%E1%BB%91i%20t%C3%A1c/vinwonders_logo.png" alt="VinWonders" class="partner-logo-img" /></div>
+</div>
+<div class="swipe-dots" id="logos-dots">
+  <span class="dot active" data-index="0"></span>
+  <span class="dot" data-index="1"></span>
+  <span class="dot" data-index="2"></span>
+  <span class="dot" data-index="3"></span>
+  <span class="dot" data-index="4"></span>
+  <span class="dot" data-index="5"></span>
+  <span class="dot" data-index="6"></span>
+</div>
+</div>
+</div>
+</section>
+<!-- BANNER DEVICE -->
+<section>
+<div class="wrap">
+<div class="banner">
+<div>
+<h2>Bạn đồng hành<br/><em>của mọi doanh nghiệp</em></h2>
+<p class="inline-style-15">Từ hộ kinh doanh nhỏ đến chuỗi nhiều chi nhánh — một giải pháp thanh toán &amp; đối soát duy nhất.</p>
+<div class="inline-style-16">
+<span class="inline-style-17">WiFi + SIM 4G</span>
+<span class="inline-style-17">In hóa đơn tại chỗ</span>
+<span class="inline-style-17">Kết nối iPOS</span>
+<span class="inline-style-17">Pin dùng cả ngày</span>
+</div>
+</div>
+<img src="https://images.langmodaquangtri.com/momo/momo-3.webp" alt="Máy thanh toán MoMo x iPOS" class="banner-device-img" />
+</div>
+</div>
+</section>
+<!-- PROCESS 6 DAYS -->
+<section class="inline-style-06" id="quytrinh">
+<div class="wrap">
+<div class="center">
+<div class="eyebrow">Nhanh chóng</div>
+<h2 class="title">Bắt đầu nhận thanh toán chỉ với <em>4 bước</em></h2>
+<p class="lead">Đơn giản, minh bạch — hoàn tất chỉ trong 6 ngày làm việc.</p>
+</div>
+<div class="proc">
+<div class="step"><div class="n">1</div><div class="day">Ngày 1</div><b>Đăng ký</b><p>Điền thông tin hoặc gọi hotline, đội ngũ tiếp nhận ngay.</p></div>
+<div class="step"><div class="n">2</div><div class="day">Ngày 2–3</div><b>Tư vấn &amp; hồ sơ</b><p>Nhân viên tư vấn cấu hình và hỗ trợ hoàn thiện hồ sơ.</p></div>
+<div class="step"><div class="n">3</div><div class="day">Ngày 4–5</div><b>Thẩm định &amp; phê duyệt</b><p>Hồ sơ được kiểm tra và phê duyệt nhanh chóng.</p></div>
+<div class="step"><div class="n">4</div><div class="day">Ngày 6</div><b>Lắp đặt &amp; sử dụng</b><p>Lắp máy, tích hợp iPOS, hướng dẫn — bắt đầu nhận tiền.</p></div>
+</div>
+<div class="proc-total">⏱ Hoàn tất trong 6 ngày làm việc</div>
+</div>
+</section>
+<!-- REGISTER FORM -->
+<section id="dangky">
+<div class="wrap">
+<div class="reg">
+<div>
+<div class="eyebrow">Nhận tư vấn</div>
+<h2 class="title inline-style-10">Để lại thông tin,<br/><em>chúng tôi gọi lại ngay</em></h2>
+<p class="inline-style-19">Chỉ cần tên và số điện thoại — đội ngũ MoMo × iPOS sẽ liên hệ tư vấn &amp; lắp đặt tận nơi trong 6 ngày làm việc.</p>
+</div>
+<div>
+<form class="inline-style-20" id="lead-form">
+<input class="inline-style-21" id="lead-name" placeholder="Họ và tên của bạn" required="" type="text"/>
+<input class="inline-style-21" id="lead-phone" placeholder="Số điện thoại của bạn" required="" type="tel"/>
+<button class="btn btn-primary inline-style-18" type="submit">Nhận tư vấn</button>
+</form>
+<div class="inline-style-22">— hoặc liên hệ ngay —</div>
+<div class="inline-style-23">
+<a class="btn btn-primary inline-style-24 contact-btn" href="tel:0349503070">
+  <svg class="phone-svg-icon" viewBox="0 0 512 512">
+    <ellipse style="fill:#ffffff;" cx="256" cy="256" rx="256" ry="255.832"></ellipse>
+    <g>
+      <rect x="331.753" y="288.52" transform="matrix(0.7879 -0.6158 0.6158 0.7879 -131.5202 286.6909)" style="fill:var(--momo);" width="37.344" height="91.504"></rect>
+      <path style="fill:var(--momo);" d="M348.696,393.736L292.344,321.6c-51.16-14.248-87.064-60.168-88.544-113.256l-56.352-72.096 c0,0-53.392,76.488,30.4,183.64S348.696,393.736,348.696,393.736z"></path>
+      <rect x="186.814" y="103.169" transform="matrix(0.7879 -0.6158 0.6158 0.7879 -48.1226 158.1244)" style="fill:var(--momo);" width="37.344" height="91.504"></rect>
+    </g>
+  </svg>
+  Gọi ngay
+</a>
+<a class="btn inline-style-25 contact-btn" href="http://zaloapp.com/qr/p/nl0sjbvdancv">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Icon_of_Zalo.svg/3840px-Icon_of_Zalo.svg.png" alt="Zalo Logo" class="zalo-btn-icon" />
+  Nhắn Zalo
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ -->
+<section class="inline-style-06" id="faq">
+<div class="wrap inline-style-26">
+<div class="center"><div class="eyebrow">Giải đáp</div><h2 class="title">Bạn hỏi, <em>MoMo</em> trả lời</h2></div>
+<div class="inline-style-27">
+<details open=""><summary>Thiết bị thanh toán MoMo nhận được những hình thức nào?</summary><div class="body">Chấp nhận thẻ nội địa &amp; quốc tế (Visa/Mastercard/JCB/Amex), QR ngân hàng, VietQR, QR ví (MoMo, ZaloPay, ShopeePay...), NFC/Apple Pay, trả góp 0% và e-voucher — tất cả trên một máy.</div></details>
+<details><summary>Có tích hợp với phần mềm bán hàng không?</summary><div class="body">Có. Máy kết nối trực tiếp iPOS: số tiền của đơn hàng (đã gồm VAT) tự đổ sang máy, nhân viên không nhập tay, đối soát &amp; báo cáo tự động.</div></details>
+<details><summary>Số tiền trên máy có khớp hóa đơn có VAT không?</summary><div class="body">Có. Số tiền đồng bộ chính xác từ hóa đơn — gồm tạm tính + VAT — không làm tròn, không lệch, khớp từng đồng để phục vụ kế toán và kê khai.</div></details>
+<details><summary>Phí giao dịch tính thế nào?</summary><div class="body">Phí thanh toán cạnh tranh, minh bạch trên từng giao dịch, không phí ẩn và không cam kết doanh thu. Mức phí cụ thể sẽ được tư vấn theo mô hình cửa hàng của bạn.</div></details>
+<details><summary>Bao lâu thì lắp đặt xong?</summary><div class="body">Quy trình hoàn tất trong 6 ngày làm việc: đăng ký → tư vấn &amp; hồ sơ → thẩm định &amp; phê duyệt → lắp đặt &amp; sử dụng.</div></details>
+</div>
+</div>
+</section>
+<!-- BANK / CERT LOGOS -->
+<section class="center">
+<div class="wrap">
+<div class="eyebrow">Chứng chỉ &amp; kết nối</div>
+<h2 class="title">Chấp nhận <em>các ngân hàng &amp; tổ chức thẻ</em></h2>
+<p class="lead">Đạt chuẩn bảo mật quốc tế, liên kết với hầu hết ngân hàng và ví tại Việt Nam.</p>
+<div class="logo-marquee-container">
+  <div class="logo-marquee-track">
+    <!-- Set 1 -->
+    <div class="logo-slide"><img src="https://images.langmodaquangtri.com/momo/pci-dss-1.png" alt="PCI DSS" /></div>
+    <div class="logo-slide"><img src="https://images.langmodaquangtri.com/momo/VISA-logo.png" alt="VISA" /></div>
+    <div class="logo-slide"><img src="https://images.langmodaquangtri.com/momo/Mastercard-logo.svg.webp" alt="Mastercard" /></div>
+    <div class="logo-slide"><img src="https://images.langmodaquangtri.com/momo/jcb.webp" alt="JCB" /></div>
+    <div class="logo-slide"><img src="https://images.langmodaquangtri.com/momo/logo-napas-16899065047812042806293-17506501221901132348312.png" alt="Napas" /></div>
+    <div class="logo-slide"><img src="https://images.langmodaquangtri.com/momo/American-Express-Color.png" alt="AMEX" /></div>
+    <div class="logo-slide"><img src="https://images.langmodaquangtri.com/momo/VietQR_Logo.png" alt="VietQR" /></div>
+    <div class="logo-slide"><img src="https://images.langmodaquangtri.com/momo/MoMo_Logo_App.svg.webp" alt="MoMo" /></div>
+    <!-- Set 2 -->
+    <div class="logo-slide"><img src="https://images.langmodaquangtri.com/momo/pci-dss-1.png" alt="PCI DSS" /></div>
+    <div class="logo-slide"><img src="https://images.langmodaquangtri.com/momo/VISA-logo.png" alt="VISA" /></div>
+    <div class="logo-slide"><img src="https://images.langmodaquangtri.com/momo/Mastercard-logo.svg.webp" alt="Mastercard" /></div>
+    <div class="logo-slide"><img src="https://images.langmodaquangtri.com/momo/jcb.webp" alt="JCB" /></div>
+    <div class="logo-slide"><img src="https://images.langmodaquangtri.com/momo/logo-napas-16899065047812042806293-17506501221901132348312.png" alt="Napas" /></div>
+    <div class="logo-slide"><img src="https://images.langmodaquangtri.com/momo/American-Express-Color.png" alt="AMEX" /></div>
+    <div class="logo-slide"><img src="https://images.langmodaquangtri.com/momo/VietQR_Logo.png" alt="VietQR" /></div>
+    <div class="logo-slide"><img src="https://images.langmodaquangtri.com/momo/MoMo_Logo_App.svg.webp" alt="MoMo" /></div>
+    <!-- Set 3 -->
+    <div class="logo-slide"><img src="https://images.langmodaquangtri.com/momo/pci-dss-1.png" alt="PCI DSS" /></div>
+    <div class="logo-slide"><img src="https://images.langmodaquangtri.com/momo/VISA-logo.png" alt="VISA" /></div>
+    <div class="logo-slide"><img src="https://images.langmodaquangtri.com/momo/Mastercard-logo.svg.webp" alt="Mastercard" /></div>
+    <div class="logo-slide"><img src="https://images.langmodaquangtri.com/momo/jcb.webp" alt="JCB" /></div>
+    <div class="logo-slide"><img src="https://images.langmodaquangtri.com/momo/logo-napas-16899065047812042806293-17506501221901132348312.png" alt="Napas" /></div>
+    <div class="logo-slide"><img src="https://images.langmodaquangtri.com/momo/American-Express-Color.png" alt="AMEX" /></div>
+    <div class="logo-slide"><img src="https://images.langmodaquangtri.com/momo/VietQR_Logo.png" alt="VietQR" /></div>
+    <div class="logo-slide"><img src="https://images.langmodaquangtri.com/momo/MoMo_Logo_App.svg.webp" alt="MoMo" /></div>
+  </div>
+</div>
+</div>
+</section>
+<footer>
+<div class="wrap">
+<div class="logo navbar-brand-logos inline-style-28" style="justify-content: center; margin-bottom: 12px;">
+<img src="https://homepage.momocdn.net/fileuploads/svg/momo-file-240411162904.svg" alt="MoMo Logo" class="momo-logo-img"/>
+<span class="logo-divider">×</span>
+<img src="https://ipos.vn/wp-content/uploads/2025/08/logo.svg" alt="iPOS Logo" class="ipos-logo-img"/>
+</div>
+    Giải pháp thanh toán toàn diện · Hotline 0349503070 · Zalo [ZALO] · [EMAIL]<br/>
+    © 2026 [Tên pháp nhân]. Thông tin phí theo tài liệu chính thức.
+  </div>
+</footer>
+<div class="sticky-bar">
+<a class="call contact-btn" href="tel:0349503070">
+  <svg class="phone-svg-icon" viewBox="0 0 512 512">
+    <ellipse style="fill:#ffffff;" cx="256" cy="256" rx="256" ry="255.832"></ellipse>
+    <g>
+      <rect x="331.753" y="288.52" transform="matrix(0.7879 -0.6158 0.6158 0.7879 -131.5202 286.6909)" style="fill:var(--momo);" width="37.344" height="91.504"></rect>
+      <path style="fill:var(--momo);" d="M348.696,393.736L292.344,321.6c-51.16-14.248-87.064-60.168-88.544-113.256l-56.352-72.096 c0,0-53.392,76.488,30.4,183.64S348.696,393.736,348.696,393.736z"></path>
+      <rect x="186.814" y="103.169" transform="matrix(0.7879 -0.6158 0.6158 0.7879 -48.1226 158.1244)" style="fill:var(--momo);" width="37.344" height="91.504"></rect>
+    </g>
+  </svg>
+  Gọi ngay
+</a>
+<a class="zalo contact-btn" href="http://zaloapp.com/qr/p/nl0sjbvdancv">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Icon_of_Zalo.svg/3840px-Icon_of_Zalo.svg.png" alt="Zalo Logo" class="zalo-btn-icon" />
+  Nhắn Zalo
+</a>
+</div>
+</body>
+</html>
